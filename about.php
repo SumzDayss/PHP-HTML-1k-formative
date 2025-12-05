@@ -16,5 +16,10 @@
     };
 
     ?>
+      <ul>
+        <li><a href="/index.html">Iet uz homepage</a></li>
+        <li><a href="/about.php">Iet uz about</a></li>
+    </ul>
+        
 </body>
 </html>
